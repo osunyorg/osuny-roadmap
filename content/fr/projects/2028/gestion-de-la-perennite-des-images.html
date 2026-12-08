@@ -15,7 +15,7 @@ meta:
     slug: "gestion-de-la-perennite-des-images"
   dates:
     created_at: 2026-12-03T11:50:55+01:00
-    updated_at: 2026-12-03T11:50:55+01:00
+    updated_at: 2026-12-08T14:21:02+01:00
     published_at: 2026-12-03T11:50:55+01:00
 search:
   id: "607e4046-c0f2-42cb-9976-bbb0159c2045"
@@ -27,7 +27,8 @@ search:
     Gestion de la pérennité des images
   summary: >-
     <p>Tout comme les fichiers dans l'espace de gestion des fichiers sont supprimés si inutilisés pendant une période de 30 jours, il faudrait avoir la même chose pour les images.</p>
-
+  body: >-
+    <p>Coût estimé  <br>  </p>  <p>Jours <br>Jours de travail</p>  <p>€ (HT) <br>Budget</p>
 
 year: 2028
 date: 2028-01-01
@@ -75,9 +76,55 @@ taxonomies:
 
 
 contents_reading_time:
-  seconds: 0
+  seconds: 2
   text: >-
     moins d'une minute
 contents:
+  - kind: block
+    template: title
+    title: >-
+      Coût estimé
+    slug: >-
+      cout-estime
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          Coût estimé
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: key_figures
+
+
+    ranks:
+      base: 3
+    top:
+      active: false
+
+    data:
+
+      figures:
+        - number: 1
+          unit: >-
+            Jours
+          description: >-
+            Jours de travail
+
+        - number: 800
+          unit: >-
+            € (HT)
+          description: >-
+            Budget
+
+
+
 
 ---
